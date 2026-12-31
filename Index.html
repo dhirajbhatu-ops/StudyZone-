@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyZone - Online Learning</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eef3ff;
+      color: #172554;
+    }
+    header {
+      background: #243b80;
+      color: white;
+      padding: 22px;
+      text-align: center;
+    }
+    .container {
+      max-width: 420px;
+      margin: 35px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 5px 25px #0001;
+    }
+    h2 { text-align: center; }
+    input, select, button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border-radius: 9px;
+      font-size: 16px;
+    }
+    input, select {
+      border: 1px solid #ccd4e8;
+    }
+    button {
+      border: 0;
+      background: #3155bd;
+      color: white;
+      font-weight: bold;
+    }
+    .note {
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📚 StudyZone</h1>
+    <p>Your Online Tuition Platform</p>
+  </header>
+
+  <main class="container">
+    <h2>Welcome to StudyZone</h2>
+    <p class="note">Login to continue learning</p>
+
+    <select id="role">
+      <option value="student">Student Login</option>
+      <option value="teacher">Teacher Login</option>
+    </select>
+
+    <input type="email" placeholder="Enter Email">
+    <input type="password" placeholder="Enter Password">
+
+    <button type="button">LOGIN</button>
+
+    <p class="note">
+      Learn • Attend Live Classes • Track Attendance
+    </p>
+  </main>
+</body>
+</html>
